@@ -1,1 +1,1 @@
-# aof
+Aplicaciones Ofimáticas de SMR
